@@ -22,7 +22,7 @@ It will support the following featureset:
       * Files will be preferentially loaded from `/atmosphere/titles/<titleid>/exefs/`, if present.
       * Files present in the original exefs a user wants to mark as not present may be "stubbed" by creating a .stub file on the SD.
       * If present, a PFS0 at `/atmosphere/titles/<titleid>/exefs.nsp` will fully replace the original exefs on 2.0.0+
-      * Redirection will be optionally togglable by holding down certain buttons.
+      * Redirection will be optionally toggleable by holding down certain buttons.
     * Full support for patching NSO content is implemented.
       * All patches at paths like `/atmosphere/exefs_patches/<user-defined patch name>/<Hex Build-ID for NSO to patch>.ips` will be applied, allowing for easy distribution of patches supporting multiple firmare versions and/or titles.
       * Both the IPS and IPS32 formats are supported. 
