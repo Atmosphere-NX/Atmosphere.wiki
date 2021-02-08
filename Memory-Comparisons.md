@@ -11,9 +11,9 @@ Note that all Atmosphère modules are now smaller than Nintendo's, with the exce
 | sm                |  380 KiB            |  292 KiB            |  204 KiB            |  172 KiB            |  208 KiB |  732 KiB
 | spl               |  276 KiB            |  428 KiB            |  256 KiB            |  220 KiB            |   56 KiB |  788 KiB
 | creport           |  936 KiB            |  728 KiB            |  652 KiB            |  620 KiB            |  316 KiB | 1104 KiB
-| erpt              |  844 KiB            |  608 KiB            |  508 KiB            |  468 KiB            |  276 KiB | 1380 KiB
-| fatal             | 2528 KiB            | 2848 KiB            | 2780 KiB            | 2568 KiB            |  -40 KiB | 1340 KiB
-| jpegdec           |  504 KiB            |  492 KiB            |  460 KiB            |  452 KiB            |   52 KiB | 1392 KiB
-| pgl               |  400 KiB            |  336 KiB            |  248 KiB            |  200 KiB            |  200 KiB | 1592 KiB
-| ro                |  488 KiB            |  428 KiB            |  316 KiB            |  168 KiB            |  320 KiB | 1912 KiB
-| eclct (stubbed)   |  848 KiB            |    0 KiB            |    0 KiB            |    0 KiB            |  848 KiB | 2760 KiB
+| erpt              |  844 KiB            |  608 KiB            |  508 KiB            |  468 KiB            |  376 KiB | 1480 KiB
+| fatal             | 2528 KiB            | 2848 KiB            | 2780 KiB            | 2568 KiB            |  -40 KiB | 1440 KiB
+| jpegdec           |  504 KiB            |  492 KiB            |  460 KiB            |  452 KiB            |   52 KiB | 1492 KiB
+| pgl               |  400 KiB            |  336 KiB            |  248 KiB            |  200 KiB            |  200 KiB | 1692 KiB
+| ro                |  488 KiB            |  428 KiB            |  316 KiB            |  168 KiB            |  320 KiB | 2012 KiB
+| eclct (stubbed)   |  848 KiB            |    0 KiB            |    0 KiB            |    0 KiB            |  848 KiB | 2860 KiB
